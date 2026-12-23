@@ -184,3 +184,33 @@ html.lang-en .es{display:none!important}
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+
+/* lightbox / visor de fotos */
+.gallery img.lb-thumb{cursor:zoom-in}
+.gallery img.lb-thumb:focus-visible{outline:3px solid var(--coral-soft);outline-offset:-3px}
+html.lb-open,body.lb-open{overflow:hidden!important}
+body.lb-open{touch-action:none}
+.lb{position:fixed;inset:0;z-index:1000;background:rgba(6,20,26,.94);display:flex;align-items:center;justify-content:center;padding:56px 12px 64px;opacity:0;transition:opacity .2s ease;touch-action:none;overscroll-behavior:contain}
+.lb[hidden]{display:none}
+.lb.lb-visible{opacity:1}
+.lb-fig{margin:0;max-width:100%;max-height:100%;display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.lb-img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,.5);transition:opacity .15s ease;-webkit-user-select:none;user-select:none}
+.lb-img.lb-loading{opacity:.35}
+.lb-btn{position:absolute;appearance:none;border:0;background:rgba(255,255,255,.12);color:#fff;width:46px;height:46px;border-radius:50%;font-size:1.6rem;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:2;transition:background .15s ease}
+.lb-btn:hover{background:rgba(255,255,255,.26)}
+.lb-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lb-top{position:absolute;top:0;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 12px 0 18px;z-index:2;pointer-events:none}
+.lb-top .lb-btn{position:static;pointer-events:auto}
+.lb-close{font-size:2rem}
+.lb-count{color:#fff;font-weight:600;font-size:.92rem;letter-spacing:.04em;opacity:.9}
+.lb-prev{left:10px;top:50%;transform:translateY(-50%)}
+.lb-next{right:10px;top:50%;transform:translateY(-50%)}
+.lb-cap{position:absolute;left:0;right:0;bottom:0;padding:12px 64px 16px;text-align:center;color:#F3EADB;font-size:.9rem;line-height:1.35;pointer-events:none}
+@media (max-width:599px){
+  .lb{padding:54px 6px 70px}
+  .lb-btn{width:42px;height:42px}
+  .lb-prev,.lb-next{top:auto;bottom:14px;transform:none;background:rgba(255,255,255,.16)}
+  .lb-prev{left:14px}
+  .lb-next{right:14px}
+  .lb-cap{bottom:0;padding:10px 66px 14px;font-size:.82rem}
+}
