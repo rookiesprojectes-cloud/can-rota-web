@@ -111,6 +111,9 @@ html.lang-en .es{display:none!important}
 .rp small,td small{font-size:.72rem;font-weight:500;color:var(--muted)}
 .month .rp{color:var(--teal-deep)}
 .rate-note{margin-top:10px;font-size:.82rem;color:var(--muted)}
+.room6-rates{margin-top:14px;padding:14px 16px;background:var(--cream);border-radius:12px;font-size:.9rem}
+.room6-rates .room6-title{font-weight:600;color:var(--teal);margin-bottom:6px}
+.room6-rates strong{font-weight:700;color:var(--teal)}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .cta-row .btn{flex:1 1 200px}
 
@@ -120,6 +123,7 @@ html.lang-en .es{display:none!important}
 .rates-table thead th{font-size:.78rem;font-weight:600;color:var(--teal);text-transform:uppercase;letter-spacing:.04em;background:var(--cream);border-bottom:0}
 .rates-table thead th:first-child{text-align:left;border-radius:10px 0 0 10px}
 .rates-table thead th:last-child{border-radius:0 10px 10px 0}
+.rates-table thead th em{display:block;font-style:normal;font-weight:400;font-size:.72rem;text-transform:none;letter-spacing:0;line-height:1.35;margin-top:3px;color:var(--muted)}
 .rates-table tbody th{text-align:left;font-weight:500;color:var(--ink)}
 .rates-table tbody th em{display:block;font-style:normal;font-weight:400;font-size:.78rem;color:var(--muted)}
 .rates-table td{font-weight:700;color:var(--teal);font-size:1.08rem;white-space:nowrap}
